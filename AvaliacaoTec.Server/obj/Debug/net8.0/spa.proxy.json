@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:5173",
+"RedirectUrl": "",
+"LaunchCommand": "npm run dev",
+"WorkingDirectory": "C:\\Users\\Ramon Borges\\Downloads\\Projetos_Ramon (1)\\Projetos_Ramon\\AvaliacaoTec\\AvaliacaoTec.Server\\..\\avaliacaotec.client",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}
